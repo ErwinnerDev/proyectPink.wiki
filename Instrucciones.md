@@ -16,7 +16,7 @@ DNS= localhost
 4. Abre una terminar (en VSC o Git bash) asegurate de estar en la carpeta raiz del proyecto `ProyectPink` e indtroduce el siguiente comando:
 
 ```
-npm init
+npm install
 ```
 
 5. Para compilar el proyecto usa el comando:
