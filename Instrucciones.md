@@ -13,7 +13,7 @@ PORT= 3000
 DNS= localhost
 ```
 
-4. Abre una terminar (en VSC o Git bash) asegurate de estar en la carpeta raiz del proyecto `ProyectPink` e indtroduce el siguiente comando:
+4. Abre una terminar (en VSC o Git bash) asegurate de estar en la carpeta raiz del proyecto `ProyectPink` e introduce el siguiente comando:
 
 ```
 npm install
